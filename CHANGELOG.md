@@ -2,6 +2,12 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-03 04:59
+
+- **uv** (astral): updated [855418fb...b1d5e97b](https://github.com/astral-sh/claude-code-plugins/compare/855418fb9ebfada49a8345a5c3ada9db2cdc2419...b1d5e97b9e7ad38f0641811105ab361a49886597), 2 file(s)
+- **ruff** (astral): updated [855418fb...b1d5e97b](https://github.com/astral-sh/claude-code-plugins/compare/855418fb9ebfada49a8345a5c3ada9db2cdc2419...b1d5e97b9e7ad38f0641811105ab361a49886597), 2 file(s)
+- **reverse-engineer-anything** (rea): updated [7915d159...a52d543f](https://github.com/morluto/rea/compare/7915d159387b14c1275d303aa27457d8da1fdef8...a52d543f735f8471606366f80fb2fb95b08d90fc), 1 file(s)
+
 ## 2026-11-30 16:54
 
 - **reverse-engineer-anything** (rea): updated [43e0567e...7915d159](https://github.com/morluto/rea/compare/43e0567ebfeb904a15931526e35a3beb1b3841c4...7915d159387b14c1275d303aa27457d8da1fdef8), 4 file(s)

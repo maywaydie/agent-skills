@@ -3,14 +3,14 @@
     "anthropic": {
       "repo": "anthropics/skills",
       "ref": "main",
-      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-      "date": "2026-11-16T09:22:47-05:00"
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "date": "2026-12-01T18:11:23-05:00"
     },
     "astral": {
       "repo": "astral-sh/claude-code-plugins",
       "ref": "main",
-      "commit": "855418fb9ebfada49a8345a5c3ada9db2cdc2419",
-      "date": "2026-11-09T12:28:46-06:00"
+      "commit": "b1d5e97b9e7ad38f0641811105ab361a49886597",
+      "date": "2026-12-02T16:24:25-05:00"
     },
     "context-eng": {
       "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
@@ -27,8 +27,8 @@
     "ida-pro-mcp": {
       "repo": "mrexodia/ida-pro-mcp",
       "ref": "main",
-      "commit": "13e480cb1198f923154b63669e8cb2faee5deaea",
-      "date": "2026-11-12T11:01:58Z"
+      "commit": "127f4da7aaad8a5eceee98b28a82f7387d22cb4f",
+      "date": "2026-12-02T02:21:22+01:00"
     },
     "lowlevel": {
       "repo": "mohitmishra786/low-level-dev-skills",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "7915d159387b14c1275d303aa27457d8da1fdef8",
-      "date": "2026-12-01T00:53:48+08:00"
+      "commit": "a52d543f735f8471606366f80fb2fb95b08d90fc",
+      "date": "2026-12-03T04:57:56Z"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -87,14 +87,14 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "281623211e5a315d8c60dc08bf5cd911c1d8fd46",
-      "date": "2026-11-30T13:24:04+09:00"
+      "commit": "5c1615eadbde088d8498ae3c36525d27746be006",
+      "date": "2026-12-03T10:02:00+09:00"
     },
     "wshobson": {
       "repo": "wshobson/agents",
       "ref": "main",
-      "commit": "c96b5f6552dba32e4492307493ee613581430715",
-      "date": "2026-11-24T09:32:25-05:00"
+      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "date": "2026-12-02T09:59:18-05:00"
     }
   },
   "skills": {
@@ -107,7 +107,7 @@
     "anti-reversing-techniques": {
       "source": "wshobson",
       "path": "plugins/reverse-engineering/skills/anti-reversing-techniques",
-      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "hash": "0d749836afdd2897"
     },
     "brainstorming": {
@@ -149,7 +149,7 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "281623211e5a315d8c60dc08bf5cd911c1d8fd46",
+      "commit": "5c1615eadbde088d8498ae3c36525d27746be006",
       "hash": "5502835e381c0ea2"
     },
     "finishing-a-development-branch": {
@@ -179,7 +179,7 @@
     "idapython": {
       "source": "ida-pro-mcp",
       "path": "skills/idapython",
-      "commit": "13e480cb1198f923154b63669e8cb2faee5deaea",
+      "commit": "127f4da7aaad8a5eceee98b28a82f7387d22cb4f",
       "hash": "fb9698ff59b1998e"
     },
     "kernel-debug": {
@@ -191,7 +191,7 @@
     "mcp-builder": {
       "source": "anthropic",
       "path": "skills/mcp-builder",
-      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "hash": "f8e859b421059ba9"
     },
     "node-best-practices": {
@@ -209,14 +209,14 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "7915d159387b14c1275d303aa27457d8da1fdef8",
-      "hash": "903f6a075e00cdc4"
+      "commit": "a52d543f735f8471606366f80fb2fb95b08d90fc",
+      "hash": "552ef86e6e04a294"
     },
     "ruff": {
       "source": "astral",
       "path": "plugins/astral/skills/ruff",
-      "commit": "855418fb9ebfada49a8345a5c3ada9db2cdc2419",
-      "hash": "018b877975d0582d"
+      "commit": "b1d5e97b9e7ad38f0641811105ab361a49886597",
+      "hash": "e169d27fe68c770f"
     },
     "semgrep": {
       "source": "trailofbits",
@@ -263,8 +263,8 @@
     "uv": {
       "source": "astral",
       "path": "plugins/astral/skills/uv",
-      "commit": "855418fb9ebfada49a8345a5c3ada9db2cdc2419",
-      "hash": "da4a3ea939c6261d"
+      "commit": "b1d5e97b9e7ad38f0641811105ab361a49886597",
+      "hash": "f0e14e6fa557180e"
     },
     "variant-analysis": {
       "source": "trailofbits",
@@ -281,7 +281,7 @@
     "webapp-testing": {
       "source": "anthropic",
       "path": "skills/webapp-testing",
-      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "hash": "3ded4688bd2037c3"
     },
     "writing-plans": {
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-11-30T16:54:07+00:00"
+  "checked": "2026-12-03T04:59:55+00:00"
 }
