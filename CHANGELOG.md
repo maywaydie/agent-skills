@@ -2,6 +2,10 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-04 05:56
+
+- **reverse-engineer-anything** (rea): updated [a52d543f...b2cf8db8](https://github.com/morluto/rea/compare/a52d543f735f8471606366f80fb2fb95b08d90fc...b2cf8db8769f8ccca4e5f795476f7e2852f40fbd), 2 file(s)
+
 ## 2026-12-03 04:59
 
 - **uv** (astral): updated [855418fb...b1d5e97b](https://github.com/astral-sh/claude-code-plugins/compare/855418fb9ebfada49a8345a5c3ada9db2cdc2419...b1d5e97b9e7ad38f0641811105ab361a49886597), 2 file(s)

@@ -9,8 +9,8 @@
     "astral": {
       "repo": "astral-sh/claude-code-plugins",
       "ref": "main",
-      "commit": "b1d5e97b9e7ad38f0641811105ab361a49886597",
-      "date": "2026-12-02T16:24:25-05:00"
+      "commit": "5909ea5a409ca1c5cd089c5129fcd0c3467cf67f",
+      "date": "2026-12-03T17:27:43-05:00"
     },
     "context-eng": {
       "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
@@ -45,8 +45,8 @@
     "mcp-windbg": {
       "repo": "svnscha/mcp-windbg",
       "ref": "develop",
-      "commit": "cf308c236e497ffaa613c54fc38babfa7da59409",
-      "date": "2026-11-16T14:40:33+01:00"
+      "commit": "b25805d0170eadb1860ea8d6385fc15c16928a3f",
+      "date": "2026-12-03T01:00:08+01:00"
     },
     "microsoft": {
       "repo": "microsoft/skills",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "a52d543f735f8471606366f80fb2fb95b08d90fc",
-      "date": "2026-12-03T04:57:56Z"
+      "commit": "b2cf8db8769f8ccca4e5f795476f7e2852f40fbd",
+      "date": "2026-12-04T13:45:50+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -87,8 +87,8 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "5c1615eadbde088d8498ae3c36525d27746be006",
-      "date": "2026-12-03T10:02:00+09:00"
+      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "date": "2026-12-04T03:27:36Z"
     },
     "wshobson": {
       "repo": "wshobson/agents",
@@ -101,7 +101,7 @@
     "analyze-dump": {
       "source": "mcp-windbg",
       "path": "plugins/mcp-windbg-skills/skills/analyze-dump",
-      "commit": "cf308c236e497ffaa613c54fc38babfa7da59409",
+      "commit": "b25805d0170eadb1860ea8d6385fc15c16928a3f",
       "hash": "db3bff0a9f926343"
     },
     "anti-reversing-techniques": {
@@ -149,7 +149,7 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "5c1615eadbde088d8498ae3c36525d27746be006",
+      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
       "hash": "5502835e381c0ea2"
     },
     "finishing-a-development-branch": {
@@ -185,7 +185,7 @@
     "kernel-debug": {
       "source": "mcp-windbg",
       "path": "plugins/mcp-windbg-skills/skills/kernel-debug",
-      "commit": "cf308c236e497ffaa613c54fc38babfa7da59409",
+      "commit": "b25805d0170eadb1860ea8d6385fc15c16928a3f",
       "hash": "4e05b99ba1bc8752"
     },
     "mcp-builder": {
@@ -209,13 +209,13 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "a52d543f735f8471606366f80fb2fb95b08d90fc",
-      "hash": "552ef86e6e04a294"
+      "commit": "b2cf8db8769f8ccca4e5f795476f7e2852f40fbd",
+      "hash": "057fbaade6194c9e"
     },
     "ruff": {
       "source": "astral",
       "path": "plugins/astral/skills/ruff",
-      "commit": "b1d5e97b9e7ad38f0641811105ab361a49886597",
+      "commit": "5909ea5a409ca1c5cd089c5129fcd0c3467cf67f",
       "hash": "e169d27fe68c770f"
     },
     "semgrep": {
@@ -263,7 +263,7 @@
     "uv": {
       "source": "astral",
       "path": "plugins/astral/skills/uv",
-      "commit": "b1d5e97b9e7ad38f0641811105ab361a49886597",
+      "commit": "5909ea5a409ca1c5cd089c5129fcd0c3467cf67f",
       "hash": "f0e14e6fa557180e"
     },
     "variant-analysis": {
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-03T04:59:55+00:00"
+  "checked": "2026-12-04T05:56:29+00:00"
 }
