@@ -3,8 +3,8 @@
     "anthropic": {
       "repo": "anthropics/skills",
       "ref": "main",
-      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-      "date": "2026-12-01T18:11:23-05:00"
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "date": "2026-12-04T09:28:56-08:00"
     },
     "astral": {
       "repo": "astral-sh/claude-code-plugins",
@@ -45,8 +45,8 @@
     "mcp-windbg": {
       "repo": "svnscha/mcp-windbg",
       "ref": "develop",
-      "commit": "b25805d0170eadb1860ea8d6385fc15c16928a3f",
-      "date": "2026-12-03T01:00:08+01:00"
+      "commit": "34adec1ac56af70d12359944940d402d0f9d7502",
+      "date": "2026-12-04T13:13:14+01:00"
     },
     "microsoft": {
       "repo": "microsoft/skills",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "b2cf8db8769f8ccca4e5f795476f7e2852f40fbd",
-      "date": "2026-12-04T13:45:50+08:00"
+      "commit": "1212407b96bb2a68606a9cd08916772dd7285310",
+      "date": "2026-12-05T22:20:01+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -101,7 +101,7 @@
     "analyze-dump": {
       "source": "mcp-windbg",
       "path": "plugins/mcp-windbg-skills/skills/analyze-dump",
-      "commit": "b25805d0170eadb1860ea8d6385fc15c16928a3f",
+      "commit": "34adec1ac56af70d12359944940d402d0f9d7502",
       "hash": "db3bff0a9f926343"
     },
     "anti-reversing-techniques": {
@@ -185,13 +185,13 @@
     "kernel-debug": {
       "source": "mcp-windbg",
       "path": "plugins/mcp-windbg-skills/skills/kernel-debug",
-      "commit": "b25805d0170eadb1860ea8d6385fc15c16928a3f",
+      "commit": "34adec1ac56af70d12359944940d402d0f9d7502",
       "hash": "4e05b99ba1bc8752"
     },
     "mcp-builder": {
       "source": "anthropic",
       "path": "skills/mcp-builder",
-      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "hash": "f8e859b421059ba9"
     },
     "node-best-practices": {
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "b2cf8db8769f8ccca4e5f795476f7e2852f40fbd",
-      "hash": "057fbaade6194c9e"
+      "commit": "1212407b96bb2a68606a9cd08916772dd7285310",
+      "hash": "cce953848c54ffad"
     },
     "ruff": {
       "source": "astral",
@@ -281,7 +281,7 @@
     "webapp-testing": {
       "source": "anthropic",
       "path": "skills/webapp-testing",
-      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "hash": "3ded4688bd2037c3"
     },
     "writing-plans": {
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-04T05:56:29+00:00"
+  "checked": "2026-12-05T14:20:50+00:00"
 }
