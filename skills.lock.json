@@ -33,8 +33,8 @@
     "lowlevel": {
       "repo": "mohitmishra786/low-level-dev-skills",
       "ref": "main",
-      "commit": "18f29518a47fda070e6ec1268cb577692fae9a10",
-      "date": "2026-11-20T18:39:55+05:30"
+      "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+      "date": "2026-12-05T20:37:44+05:30"
     },
     "mcollina": {
       "repo": "mcollina/skills",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "1212407b96bb2a68606a9cd08916772dd7285310",
-      "date": "2026-12-05T22:20:01+08:00"
+      "commit": "e888b1c276957e1c8075654810dbca634766e225",
+      "date": "2026-12-06T22:15:39+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -173,7 +173,7 @@
     "hypervisor-internals": {
       "source": "lowlevel",
       "path": "skills/virtualization/hypervisor-internals",
-      "commit": "18f29518a47fda070e6ec1268cb577692fae9a10",
+      "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
       "hash": "5be292a18f146bce"
     },
     "idapython": {
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "1212407b96bb2a68606a9cd08916772dd7285310",
-      "hash": "cce953848c54ffad"
+      "commit": "e888b1c276957e1c8075654810dbca634766e225",
+      "hash": "7c949617749dd526"
     },
     "ruff": {
       "source": "astral",
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-05T14:20:50+00:00"
+  "checked": "2026-12-06T14:24:13+00:00"
 }
