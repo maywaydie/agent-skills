@@ -39,8 +39,8 @@
     "mcollina": {
       "repo": "mcollina/skills",
       "ref": "main",
-      "commit": "c75d70dbfbe991d8cec42aeda0b64ff14fbb9ac7",
-      "date": "2026-10-18T07:20:30Z"
+      "commit": "8d7987af40889c796541ac44b44864cb27de83a8",
+      "date": "2026-12-09T18:29:54+01:00"
     },
     "mcp-windbg": {
       "repo": "svnscha/mcp-windbg",
@@ -51,8 +51,8 @@
     "microsoft": {
       "repo": "microsoft/skills",
       "ref": "main",
-      "commit": "47eb3888eb42aef074fcb617931bf6e5934e45d9",
-      "date": "2026-11-20T09:31:05-08:00"
+      "commit": "97ff865966d669c47be27703977f30df64d3533b",
+      "date": "2026-12-08T10:01:05-08:00"
     },
     "mitsuhiko": {
       "repo": "mitsuhiko/agent-stuff",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "e888b1c276957e1c8075654810dbca634766e225",
-      "date": "2026-12-06T22:15:39+08:00"
+      "commit": "033cf5b6945c5837bdf6ca861e0c817036f09801",
+      "date": "2026-12-09T18:46:19Z"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -87,14 +87,14 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
-      "date": "2026-12-04T03:27:36Z"
+      "commit": "b8bd9835b665fc434c9ed54247a5f320a4208707",
+      "date": "2026-12-09T15:25:51+09:00"
     },
     "wshobson": {
       "repo": "wshobson/agents",
       "ref": "main",
-      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-      "date": "2026-12-02T09:59:18-05:00"
+      "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "date": "2026-12-08T11:59:09-05:00"
     }
   },
   "skills": {
@@ -107,7 +107,7 @@
     "anti-reversing-techniques": {
       "source": "wshobson",
       "path": "plugins/reverse-engineering/skills/anti-reversing-techniques",
-      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
       "hash": "0d749836afdd2897"
     },
     "brainstorming": {
@@ -131,7 +131,7 @@
     "debugview": {
       "source": "microsoft",
       "path": ".github/skills/debugview",
-      "commit": "47eb3888eb42aef074fcb617931bf6e5934e45d9",
+      "commit": "97ff865966d669c47be27703977f30df64d3533b",
       "hash": "12b869e8b4a19d9a"
     },
     "dispatching-parallel-agents": {
@@ -149,7 +149,7 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "commit": "b8bd9835b665fc434c9ed54247a5f320a4208707",
       "hash": "5502835e381c0ea2"
     },
     "finishing-a-development-branch": {
@@ -197,8 +197,8 @@
     "node-best-practices": {
       "source": "mcollina",
       "path": "skills/node",
-      "commit": "c75d70dbfbe991d8cec42aeda0b64ff14fbb9ac7",
-      "hash": "c8a1a1e6a2273be5"
+      "commit": "8d7987af40889c796541ac44b44864cb27de83a8",
+      "hash": "4f021c9895bd9b1f"
     },
     "receiving-code-review": {
       "source": "superpowers",
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "e888b1c276957e1c8075654810dbca634766e225",
-      "hash": "7c949617749dd526"
+      "commit": "033cf5b6945c5837bdf6ca861e0c817036f09801",
+      "hash": "535cd2fe664c5963"
     },
     "ruff": {
       "source": "astral",
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-06T14:24:13+00:00"
+  "checked": "2026-12-09T18:56:35+00:00"
 }

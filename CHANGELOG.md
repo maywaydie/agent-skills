@@ -2,6 +2,11 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-09 18:56
+
+- **node-best-practices** (mcollina): updated [c75d70db...8d7987af](https://github.com/mcollina/skills/compare/c75d70dbfbe991d8cec42aeda0b64ff14fbb9ac7...8d7987af40889c796541ac44b44864cb27de83a8), 1 file(s)
+- **reverse-engineer-anything** (rea): updated [e888b1c2...033cf5b6](https://github.com/morluto/rea/compare/e888b1c276957e1c8075654810dbca634766e225...033cf5b6945c5837bdf6ca861e0c817036f09801), 1 file(s)
+
 ## 2026-12-06 14:24
 
 - **reverse-engineer-anything** (rea): updated [1212407b...e888b1c2](https://github.com/morluto/rea/compare/1212407b96bb2a68606a9cd08916772dd7285310...e888b1c276957e1c8075654810dbca634766e225), 2 file(s)
