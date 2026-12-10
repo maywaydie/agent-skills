@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "033cf5b6945c5837bdf6ca861e0c817036f09801",
-      "date": "2026-12-09T18:46:19Z"
+      "commit": "6c1781256b5f3432836906613219d275cc0b4f8a",
+      "date": "2026-12-11T04:50:17+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -81,14 +81,14 @@
     "trailofbits": {
       "repo": "trailofbits/skills",
       "ref": "main",
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
-      "date": "2026-11-12T12:48:47-05:00"
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "date": "2026-12-10T08:01:04-05:00"
     },
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "b8bd9835b665fc434c9ed54247a5f320a4208707",
-      "date": "2026-12-09T15:25:51+09:00"
+      "commit": "2e23a462e251c5a93cb136196e6b01be07e3e748",
+      "date": "2026-12-10T17:43:09+09:00"
     },
     "wshobson": {
       "repo": "wshobson/agents",
@@ -119,7 +119,7 @@
     "codeql": {
       "source": "trailofbits",
       "path": "plugins/static-analysis/skills/codeql",
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "hash": "3be73372a35f9ca7"
     },
     "context-optimization": {
@@ -149,7 +149,7 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "b8bd9835b665fc434c9ed54247a5f320a4208707",
+      "commit": "2e23a462e251c5a93cb136196e6b01be07e3e748",
       "hash": "5502835e381c0ea2"
     },
     "finishing-a-development-branch": {
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "033cf5b6945c5837bdf6ca861e0c817036f09801",
-      "hash": "535cd2fe664c5963"
+      "commit": "6c1781256b5f3432836906613219d275cc0b4f8a",
+      "hash": "936965ef1eacd909"
     },
     "ruff": {
       "source": "astral",
@@ -221,7 +221,7 @@
     "semgrep": {
       "source": "trailofbits",
       "path": "plugins/static-analysis/skills/semgrep",
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "hash": "60ac614a251e3014"
     },
     "skill-scanner": {
@@ -269,7 +269,7 @@
     "variant-analysis": {
       "source": "trailofbits",
       "path": "plugins/variant-analysis/skills/variant-analysis",
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "hash": "ad48462065c62774"
     },
     "verification-before-completion": {
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-09T18:56:35+00:00"
+  "checked": "2026-12-10T20:52:04+00:00"
 }
