@@ -2,6 +2,16 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-12 20:43
+
+- **brainstorming** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 5 file(s)
+- **writing-plans** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 1 file(s)
+- **executing-plans** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 3 file(s)
+- **subagent-driven-development** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 7 file(s)
+- **systematic-debugging** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 3 file(s)
+- **using-git-worktrees** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 1 file(s)
+- **finishing-a-development-branch** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 1 file(s)
+
 ## 2026-12-10 20:52
 
 - **reverse-engineer-anything** (rea): updated [033cf5b6...6c178125](https://github.com/morluto/rea/compare/033cf5b6945c5837bdf6ca861e0c817036f09801...6c1781256b5f3432836906613219d275cc0b4f8a), 5 file(s)

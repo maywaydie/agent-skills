@@ -63,20 +63,20 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "6c1781256b5f3432836906613219d275cc0b4f8a",
-      "date": "2026-12-11T04:50:17+08:00"
+      "commit": "4acbc17e9058441e635265adefe10b968f2d8fe8",
+      "date": "2026-12-12T22:11:18+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
       "ref": "main",
-      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
-      "date": "2026-11-14T19:38:57Z"
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "date": "2026-12-11T11:19:53-05:00"
     },
     "superpowers": {
       "repo": "obra/superpowers",
       "ref": "main",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "date": "2026-11-03T14:17:07-08:00"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "date": "2026-12-11T16:00:15-08:00"
     },
     "trailofbits": {
       "repo": "trailofbits/skills",
@@ -87,14 +87,14 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "2e23a462e251c5a93cb136196e6b01be07e3e748",
-      "date": "2026-12-10T17:43:09+09:00"
+      "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+      "date": "2026-12-11T13:30:39+09:00"
     },
     "wshobson": {
       "repo": "wshobson/agents",
       "ref": "main",
-      "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-      "date": "2026-12-08T11:59:09-05:00"
+      "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+      "date": "2026-12-12T10:42:04-05:00"
     }
   },
   "skills": {
@@ -107,14 +107,14 @@
     "anti-reversing-techniques": {
       "source": "wshobson",
       "path": "plugins/reverse-engineering/skills/anti-reversing-techniques",
-      "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
       "hash": "0d749836afdd2897"
     },
     "brainstorming": {
       "source": "superpowers",
       "path": "skills/brainstorming",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "9cbcfcd803d6c921"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "0483dc9db0be4969"
     },
     "codeql": {
       "source": "trailofbits",
@@ -137,26 +137,26 @@
     "dispatching-parallel-agents": {
       "source": "superpowers",
       "path": "skills/dispatching-parallel-agents",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "hash": "be76b37714d28bf1"
     },
     "executing-plans": {
       "source": "superpowers",
       "path": "skills/executing-plans",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "a067a94fe8110a62"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "474c7a4fff7555a7"
     },
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "2e23a462e251c5a93cb136196e6b01be07e3e748",
+      "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
       "hash": "5502835e381c0ea2"
     },
     "finishing-a-development-branch": {
       "source": "superpowers",
       "path": "skills/finishing-a-development-branch",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "4f7fd7f9c9602108"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "981231bbc86c111f"
     },
     "ghidra": {
       "source": "mitsuhiko",
@@ -203,13 +203,13 @@
     "receiving-code-review": {
       "source": "superpowers",
       "path": "skills/receiving-code-review",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "hash": "572d39c6591be130"
     },
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "6c1781256b5f3432836906613219d275cc0b4f8a",
+      "commit": "4acbc17e9058441e635265adefe10b968f2d8fe8",
       "hash": "936965ef1eacd909"
     },
     "ruff": {
@@ -227,25 +227,25 @@
     "skill-scanner": {
       "source": "sentry",
       "path": "skills/skill-scanner",
-      "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
       "hash": "e6610c5c8f9cb32f"
     },
     "subagent-driven-development": {
       "source": "superpowers",
       "path": "skills/subagent-driven-development",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "d20d7b201382e434"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "62f1fd6d024e7b1e"
     },
     "systematic-debugging": {
       "source": "superpowers",
       "path": "skills/systematic-debugging",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "bd40195f384a44a3"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "22c4a369d77dca3f"
     },
     "test-driven-development": {
       "source": "superpowers",
       "path": "skills/test-driven-development",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "hash": "c2f2f58e684fae5b"
     },
     "tool-design": {
@@ -257,8 +257,8 @@
     "using-git-worktrees": {
       "source": "superpowers",
       "path": "skills/using-git-worktrees",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "65a5a2dcb9cc4af9"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "4625fc195437860b"
     },
     "uv": {
       "source": "astral",
@@ -275,7 +275,7 @@
     "verification-before-completion": {
       "source": "superpowers",
       "path": "skills/verification-before-completion",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "hash": "2848ae643f448814"
     },
     "webapp-testing": {
@@ -287,10 +287,10 @@
     "writing-plans": {
       "source": "superpowers",
       "path": "skills/writing-plans",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "hash": "98883feb71121ce9"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "hash": "5450cbb98157d08d"
     }
   },
   "held": {},
-  "checked": "2026-12-10T20:52:04+00:00"
+  "checked": "2026-12-12T20:43:27+00:00"
 }
