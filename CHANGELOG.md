@@ -2,6 +2,10 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-13 19:54
+
+- **reverse-engineer-anything** (rea): updated [4acbc17e...14412807](https://github.com/morluto/rea/compare/4acbc17e9058441e635265adefe10b968f2d8fe8...144128070069f55cea808d2fa08b753ec47f8e95), 1 file(s)
+
 ## 2026-12-12 20:43
 
 - **brainstorming** (superpowers): updated [22f0b463...522986da](https://github.com/obra/superpowers/compare/22f0b463e7a5e579904dd6211a520321035526f7...522986dabe61efd8bee711a6ffe30df679cf6195), 5 file(s)
