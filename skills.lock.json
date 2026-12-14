@@ -39,8 +39,8 @@
     "mcollina": {
       "repo": "mcollina/skills",
       "ref": "main",
-      "commit": "8d7987af40889c796541ac44b44864cb27de83a8",
-      "date": "2026-12-09T18:29:54+01:00"
+      "commit": "3a0074d0e7b404a57990e9270bf4ddbe787823fb",
+      "date": "2026-12-14T06:31:46-07:00"
     },
     "mcp-windbg": {
       "repo": "svnscha/mcp-windbg",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "144128070069f55cea808d2fa08b753ec47f8e95",
-      "date": "2026-12-14T03:35:20+08:00"
+      "commit": "8484551fbb1d00cafe77460425f727d003ccb4d3",
+      "date": "2026-12-14T15:22:01Z"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -87,14 +87,14 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
-      "date": "2026-12-11T13:30:39+09:00"
+      "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
+      "date": "2026-12-14T05:31:48Z"
     },
     "wshobson": {
       "repo": "wshobson/agents",
       "ref": "main",
-      "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-      "date": "2026-12-12T10:42:04-05:00"
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "date": "2026-12-14T12:34:46-05:00"
     }
   },
   "skills": {
@@ -107,7 +107,7 @@
     "anti-reversing-techniques": {
       "source": "wshobson",
       "path": "plugins/reverse-engineering/skills/anti-reversing-techniques",
-      "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
       "hash": "0d749836afdd2897"
     },
     "brainstorming": {
@@ -149,7 +149,7 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+      "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
       "hash": "5502835e381c0ea2"
     },
     "finishing-a-development-branch": {
@@ -197,7 +197,7 @@
     "node-best-practices": {
       "source": "mcollina",
       "path": "skills/node",
-      "commit": "8d7987af40889c796541ac44b44864cb27de83a8",
+      "commit": "3a0074d0e7b404a57990e9270bf4ddbe787823fb",
       "hash": "4f021c9895bd9b1f"
     },
     "receiving-code-review": {
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "144128070069f55cea808d2fa08b753ec47f8e95",
-      "hash": "85d3bbed478910ab"
+      "commit": "8484551fbb1d00cafe77460425f727d003ccb4d3",
+      "hash": "815b010a643e661b"
     },
     "ruff": {
       "source": "astral",
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-13T19:54:49+00:00"
+  "checked": "2026-12-14T22:35:25+00:00"
 }
