@@ -51,8 +51,8 @@
     "microsoft": {
       "repo": "microsoft/skills",
       "ref": "main",
-      "commit": "97ff865966d669c47be27703977f30df64d3533b",
-      "date": "2026-12-08T10:01:05-08:00"
+      "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+      "date": "2026-12-14T15:15:11-08:00"
     },
     "mitsuhiko": {
       "repo": "mitsuhiko/agent-stuff",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "8484551fbb1d00cafe77460425f727d003ccb4d3",
-      "date": "2026-12-14T15:22:01Z"
+      "commit": "9aeab0c81e64d31788372858de012036951ec72c",
+      "date": "2026-12-16T01:06:35Z"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -87,8 +87,8 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
-      "date": "2026-12-14T05:31:48Z"
+      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+      "date": "2026-12-15T12:26:09+09:00"
     },
     "wshobson": {
       "repo": "wshobson/agents",
@@ -131,7 +131,7 @@
     "debugview": {
       "source": "microsoft",
       "path": ".github/skills/debugview",
-      "commit": "97ff865966d669c47be27703977f30df64d3533b",
+      "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
       "hash": "12b869e8b4a19d9a"
     },
     "dispatching-parallel-agents": {
@@ -149,8 +149,8 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
-      "hash": "5502835e381c0ea2"
+      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+      "hash": "dfa2b2f5a0490eb5"
     },
     "finishing-a-development-branch": {
       "source": "superpowers",
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "8484551fbb1d00cafe77460425f727d003ccb4d3",
-      "hash": "815b010a643e661b"
+      "commit": "9aeab0c81e64d31788372858de012036951ec72c",
+      "hash": "aa1adf64137bfda2"
     },
     "ruff": {
       "source": "astral",
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-14T22:35:25+00:00"
+  "checked": "2026-12-16T01:08:49+00:00"
 }
