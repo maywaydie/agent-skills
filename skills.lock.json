@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "4c552f6070fa80aff053c34ff0b1f6c48c967581",
-      "date": "2026-12-17T09:03:13Z"
+      "commit": "0ccdc98cd8a23950acc342701eec308c049261e5",
+      "date": "2026-12-18T11:10:49Z"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "4c552f6070fa80aff053c34ff0b1f6c48c967581",
-      "hash": "e3817204d7b1d7c0"
+      "commit": "0ccdc98cd8a23950acc342701eec308c049261e5",
+      "hash": "63a7a903d7ca8db5"
     },
     "ruff": {
       "source": "astral",
@@ -292,5 +292,5 @@
     }
   },
   "held": {},
-  "checked": "2026-12-17T11:39:50+00:00"
+  "checked": "2026-12-18T11:17:20+00:00"
 }
