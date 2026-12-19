@@ -2,6 +2,10 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-19 10:45
+
+- **reverse-engineer-anything** (rea): updated [0ccdc98c...814ef71b](https://github.com/morluto/rea/compare/0ccdc98cd8a23950acc342701eec308c049261e5...814ef71b32ea5b4c3bb6af091fa2307622b1a4f2), 2 file(s)
+
 ## 2026-12-18 11:17
 
 - **reverse-engineer-anything** (rea): updated [4c552f60...0ccdc98c](https://github.com/morluto/rea/compare/4c552f6070fa80aff053c34ff0b1f6c48c967581...0ccdc98cd8a23950acc342701eec308c049261e5), 3 file(s)
