@@ -2,6 +2,10 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-22 12:40
+
+- **find-skills** (vercel-skills): updated [fbf1a44b...248fea64](https://github.com/vercel-labs/skills/compare/fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75...248fea646fa7fdc2ebee05b7c083550047bc884b), 1 file(s)
+
 ## 2026-12-21 12:57
 
 - **reverse-engineer-anything** (rea): updated [a39bb648...195c7873](https://github.com/morluto/rea/compare/a39bb64898ada32f98d0fcd2e5b81f987c2f996f...195c78736a99b0353d7d375eb1baadc27ea8dd55), 6 file(s)

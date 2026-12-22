@@ -1,7 +1,7 @@
 # Source of `find-skills`
 
 - Upstream: https://github.com/vercel-labs/skills (`skills/find-skills`, branch `main`)
-- Commit: [fbf1a44bbc4b](https://github.com/vercel-labs/skills/tree/fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75/skills/find-skills) from 2026-12-21T03:04:27Z
+- Commit: [248fea646fa7](https://github.com/vercel-labs/skills/tree/248fea646fa7fdc2ebee05b7c083550047bc884b/skills/find-skills) from 2026-12-22T08:06:02Z
 - Licence: MIT
-- Vendored by tools/skillsync.py on 2026-12-21. Do not edit by hand:
+- Vendored by tools/skillsync.py on 2026-12-22. Do not edit by hand:
   the next update overwrites this folder. Put local changes in a skill of your own.
