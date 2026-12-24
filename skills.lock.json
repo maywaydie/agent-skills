@@ -3,8 +3,8 @@
     "anthropic": {
       "repo": "anthropics/skills",
       "ref": "main",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "date": "2026-12-04T09:28:56-08:00"
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "date": "2026-12-22T19:49:57Z"
     },
     "astral": {
       "repo": "astral-sh/claude-code-plugins",
@@ -63,14 +63,14 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "ebd2a1dc7a40b9a63c564a6d1211853d3acff0fe",
-      "date": "2026-12-22T20:25:39+08:00"
+      "commit": "065e5650e4bc1863ecbc52ae49ded84a1c6d14bb",
+      "date": "2026-12-24T20:15:06+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
       "ref": "main",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
-      "date": "2026-12-11T11:19:53-05:00"
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
+      "date": "2026-12-22T14:24:12+01:00"
     },
     "superpowers": {
       "repo": "obra/superpowers",
@@ -87,14 +87,14 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
-      "date": "2026-12-22T08:06:02Z"
+      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+      "date": "2026-12-23T15:25:25+09:00"
     },
     "wshobson": {
       "repo": "wshobson/agents",
       "ref": "main",
-      "commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-      "date": "2026-12-21T15:42:08-05:00"
+      "commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+      "date": "2026-12-23T21:49:26-05:00"
     }
   },
   "skills": {
@@ -107,7 +107,7 @@
     "anti-reversing-techniques": {
       "source": "wshobson",
       "path": "plugins/reverse-engineering/skills/anti-reversing-techniques",
-      "commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+      "commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
       "hash": "0d749836afdd2897"
     },
     "brainstorming": {
@@ -149,7 +149,7 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
+      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
       "hash": "c02e891396b46ec5"
     },
     "finishing-a-development-branch": {
@@ -191,7 +191,7 @@
     "mcp-builder": {
       "source": "anthropic",
       "path": "skills/mcp-builder",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "hash": "f8e859b421059ba9"
     },
     "node-best-practices": {
@@ -209,7 +209,7 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "ebd2a1dc7a40b9a63c564a6d1211853d3acff0fe",
+      "commit": "065e5650e4bc1863ecbc52ae49ded84a1c6d14bb",
       "hash": "e22ca9fcd0b0ac6d"
     },
     "ruff": {
@@ -227,7 +227,7 @@
     "skill-scanner": {
       "source": "sentry",
       "path": "skills/skill-scanner",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "hash": "e6610c5c8f9cb32f"
     },
     "subagent-driven-development": {
@@ -281,7 +281,7 @@
     "webapp-testing": {
       "source": "anthropic",
       "path": "skills/webapp-testing",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "hash": "3ded4688bd2037c3"
     },
     "writing-plans": {
@@ -291,6 +291,21 @@
       "hash": "5450cbb98157d08d"
     }
   },
-  "held": {},
-  "checked": "2026-12-22T12:40:24+00:00"
+  "held": {
+    "tool-design": {
+      "source": "context-eng",
+      "commit": "0129d834c3f03effb7567ab54560ab67c5aa4048",
+      "code_files": [
+        "scripts/description_generator.py"
+      ]
+    },
+    "context-optimization": {
+      "source": "context-eng",
+      "commit": "0129d834c3f03effb7567ab54560ab67c5aa4048",
+      "code_files": [
+        "scripts/compaction.py"
+      ]
+    }
+  },
+  "checked": "2026-12-24T12:25:55+00:00"
 }

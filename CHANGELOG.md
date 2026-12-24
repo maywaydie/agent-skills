@@ -2,6 +2,11 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-24 12:25
+
+- **tool-design** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/description_generator.py
+- **context-optimization** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/compaction.py
+
 ## 2026-12-22 12:40
 
 - **find-skills** (vercel-skills): updated [fbf1a44b...248fea64](https://github.com/vercel-labs/skills/compare/fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75...248fea646fa7fdc2ebee05b7c083550047bc884b), 1 file(s)
