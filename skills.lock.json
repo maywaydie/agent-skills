@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "499c7e72f64a2b7904f9c1d3f02da6f747552702",
-      "date": "2026-12-25T20:09:16+08:00"
+      "commit": "3827b939196622d1a253933cd8109262589e2562",
+      "date": "2026-12-26T11:39:03Z"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -93,8 +93,8 @@
     "wshobson": {
       "repo": "wshobson/agents",
       "ref": "main",
-      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-      "date": "2026-12-24T11:56:20-05:00"
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "date": "2026-12-25T11:04:37-05:00"
     }
   },
   "skills": {
@@ -107,7 +107,7 @@
     "anti-reversing-techniques": {
       "source": "wshobson",
       "path": "plugins/reverse-engineering/skills/anti-reversing-techniques",
-      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
       "hash": "0d749836afdd2897"
     },
     "brainstorming": {
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "499c7e72f64a2b7904f9c1d3f02da6f747552702",
-      "hash": "ad600f9a55264d17"
+      "commit": "3827b939196622d1a253933cd8109262589e2562",
+      "hash": "47ec01b0cddae9ac"
     },
     "ruff": {
       "source": "astral",
@@ -307,5 +307,5 @@
       ]
     }
   },
-  "checked": "2026-12-25T12:11:24+00:00"
+  "checked": "2026-12-26T11:40:06+00:00"
 }
