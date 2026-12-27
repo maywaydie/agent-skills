@@ -1,7 +1,7 @@
 # Source of `reverse-engineer-anything`
 
 - Upstream: https://github.com/morluto/rea (`.agents/skills/reverse-engineer-anything`, branch `main`)
-- Commit: [3827b9391966](https://github.com/morluto/rea/tree/3827b939196622d1a253933cd8109262589e2562/.agents/skills/reverse-engineer-anything) from 2026-12-26T11:39:03Z
+- Commit: [b6d8377ed912](https://github.com/morluto/rea/tree/b6d8377ed9122660aad9af57670537f588a36a01/.agents/skills/reverse-engineer-anything) from 2026-12-27T11:46:20Z
 - Licence: MIT
-- Vendored by tools/skillsync.py on 2026-12-26. Do not edit by hand:
+- Vendored by tools/skillsync.py on 2026-12-27. Do not edit by hand:
   the next update overwrites this folder. Put local changes in a skill of your own.
