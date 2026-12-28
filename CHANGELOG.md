@@ -2,6 +2,12 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-28 14:14
+
+- **reverse-engineer-anything** (rea): updated [b6d8377e...36775ab4](https://github.com/morluto/rea/compare/b6d8377ed9122660aad9af57670537f588a36a01...36775ab49fabf47fd6df3cab22bc7b2ebfa0645a), 2 file(s)
+- **tool-design** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/description_generator.py
+- **context-optimization** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/compaction.py
+
 ## 2026-12-27 11:46
 
 - **reverse-engineer-anything** (rea): updated [3827b939...b6d8377e](https://github.com/morluto/rea/compare/3827b939196622d1a253933cd8109262589e2562...b6d8377ed9122660aad9af57670537f588a36a01), 4 file(s)
