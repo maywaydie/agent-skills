@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "36775ab49fabf47fd6df3cab22bc7b2ebfa0645a",
-      "date": "2026-12-28T22:01:06+08:00"
+      "commit": "4fecc4ea463eef72fac5e3165cdf14589dabb415",
+      "date": "2026-12-29T21:22:48+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -87,8 +87,8 @@
     "vercel-skills": {
       "repo": "vercel-labs/skills",
       "ref": "main",
-      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
-      "date": "2026-12-23T15:25:25+09:00"
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "date": "2026-12-29T10:14:12Z"
     },
     "wshobson": {
       "repo": "wshobson/agents",
@@ -149,8 +149,8 @@
     "find-skills": {
       "source": "vercel-skills",
       "path": "skills/find-skills",
-      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
-      "hash": "c02e891396b46ec5"
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "hash": "5b37f92be6b945d6"
     },
     "finishing-a-development-branch": {
       "source": "superpowers",
@@ -209,7 +209,7 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "36775ab49fabf47fd6df3cab22bc7b2ebfa0645a",
+      "commit": "4fecc4ea463eef72fac5e3165cdf14589dabb415",
       "hash": "33a2b04e6003fce3"
     },
     "ruff": {
@@ -307,5 +307,5 @@
       ]
     }
   },
-  "checked": "2026-12-28T14:14:07+00:00"
+  "checked": "2026-12-29T13:30:20+00:00"
 }

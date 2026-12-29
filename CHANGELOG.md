@@ -2,6 +2,12 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2026-12-29 13:30
+
+- **find-skills** (vercel-skills): updated [cf40f6eb...d39719a6](https://github.com/vercel-labs/skills/compare/cf40f6eb937e8ec9212250622e95d59b276f6802...d39719a60cc463f507bec94c362b15b2bdd08a4e), 1 file(s)
+- **tool-design** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/description_generator.py
+- **context-optimization** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/compaction.py
+
 ## 2026-12-28 14:14
 
 - **reverse-engineer-anything** (rea): updated [b6d8377e...36775ab4](https://github.com/morluto/rea/compare/b6d8377ed9122660aad9af57670537f588a36a01...36775ab49fabf47fd6df3cab22bc7b2ebfa0645a), 2 file(s)
