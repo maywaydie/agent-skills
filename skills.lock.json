@@ -45,8 +45,8 @@
     "mcp-windbg": {
       "repo": "svnscha/mcp-windbg",
       "ref": "develop",
-      "commit": "34adec1ac56af70d12359944940d402d0f9d7502",
-      "date": "2026-12-04T13:13:14+01:00"
+      "commit": "50cbeb510abab2e354f80951f53f736df3788314",
+      "date": "2026-12-30T08:10:09+01:00"
     },
     "microsoft": {
       "repo": "microsoft/skills",
@@ -63,8 +63,8 @@
     "rea": {
       "repo": "morluto/rea",
       "ref": "main",
-      "commit": "4fecc4ea463eef72fac5e3165cdf14589dabb415",
-      "date": "2026-12-29T21:22:48+08:00"
+      "commit": "d286926b7c4b3252060bb1113b5059428f144be2",
+      "date": "2026-12-30T20:48:59+08:00"
     },
     "sentry": {
       "repo": "getsentry/skills",
@@ -101,7 +101,7 @@
     "analyze-dump": {
       "source": "mcp-windbg",
       "path": "plugins/mcp-windbg-skills/skills/analyze-dump",
-      "commit": "34adec1ac56af70d12359944940d402d0f9d7502",
+      "commit": "50cbeb510abab2e354f80951f53f736df3788314",
       "hash": "db3bff0a9f926343"
     },
     "anti-reversing-techniques": {
@@ -185,7 +185,7 @@
     "kernel-debug": {
       "source": "mcp-windbg",
       "path": "plugins/mcp-windbg-skills/skills/kernel-debug",
-      "commit": "34adec1ac56af70d12359944940d402d0f9d7502",
+      "commit": "50cbeb510abab2e354f80951f53f736df3788314",
       "hash": "4e05b99ba1bc8752"
     },
     "mcp-builder": {
@@ -209,8 +209,8 @@
     "reverse-engineer-anything": {
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "commit": "4fecc4ea463eef72fac5e3165cdf14589dabb415",
-      "hash": "33a2b04e6003fce3"
+      "commit": "d286926b7c4b3252060bb1113b5059428f144be2",
+      "hash": "90b474ced5934336"
     },
     "ruff": {
       "source": "astral",
@@ -307,5 +307,5 @@
       ]
     }
   },
-  "checked": "2026-12-29T13:30:20+00:00"
+  "checked": "2026-12-30T12:49:44+00:00"
 }
