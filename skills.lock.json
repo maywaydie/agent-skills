@@ -39,8 +39,8 @@
     "mcollina": {
       "repo": "mcollina/skills",
       "ref": "main",
-      "commit": "80b0da77af6efaed18e8741d9905cac5b95ead08",
-      "date": "2026-12-21T18:59:38+01:00"
+      "commit": "70f7c23fc4d1084c2ec43cd8dbcbcc625e698bae",
+      "date": "2026-12-31T22:01:19+01:00"
     },
     "mcp-windbg": {
       "repo": "svnscha/mcp-windbg",
@@ -197,8 +197,8 @@
     "node-best-practices": {
       "source": "mcollina",
       "path": "skills/node",
-      "commit": "80b0da77af6efaed18e8741d9905cac5b95ead08",
-      "hash": "4f021c9895bd9b1f"
+      "commit": "70f7c23fc4d1084c2ec43cd8dbcbcc625e698bae",
+      "hash": "66e1d7c68185e0ca"
     },
     "receiving-code-review": {
       "source": "superpowers",
@@ -307,5 +307,5 @@
       ]
     }
   },
-  "checked": "2026-12-31T13:04:32+00:00"
+  "checked": "2027-01-01T13:38:42+00:00"
 }
