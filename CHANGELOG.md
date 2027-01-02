@@ -2,6 +2,11 @@
 
 Written by `tools/skillsync.py update`.
 
+## 2027-01-02 12:12
+
+- **tool-design** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/description_generator.py
+- **context-optimization** (context-eng): HELD at old version, upstream `0129d834` changes code: scripts/compaction.py
+
 ## 2027-01-01 13:38
 
 - **node-best-practices** (mcollina): updated [80b0da77...70f7c23f](https://github.com/mcollina/skills/compare/80b0da77af6efaed18e8741d9905cac5b95ead08...70f7c23fc4d1084c2ec43cd8dbcbcc625e698bae), 2 file(s)
